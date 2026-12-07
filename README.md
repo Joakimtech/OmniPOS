@@ -157,6 +157,7 @@ OmniPOS supports flexible operation modes:
 #### Standalone Mobile Mode
 
 * Launch the mobile interface
+  
 * Manage sales directly from your phone
 
 #### Linked Mode (Recommended)

@@ -5,7 +5,6 @@
 ---
 
 ## The "Why" (Business Niche)
-
 Small retail businesses—kiosks, mini-marts, and local shops—face real challenges:
 
 *  Expensive POS hardware (barcode scanners, terminals, printers)
